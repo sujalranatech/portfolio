@@ -1,16 +1,72 @@
-# React + Vite
+# Sujal Rana — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for **Sujal Rana**, Frontend & Full Stack Developer based in Gujarat, India. Built with React, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live Site:** https://portfolio-sujal-c1f3.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Sections
 
-## React Compiler
+- **Hero** — Introduction, résumé download (`public/resume.pdf`), and quick links to selected work
+- **Projects** — Filterable showcase (`All`, `Developer Tools`, `Full Stack`, `E-Commerce`) with live previews and project details
+- **About** — Bio, academic & certification highlights, and core stack overview
+- **Experience** — Roles at Baroda Web and It Idol Technologies
+- **Skills** — Categorized toolkit across Frontend, Backend, Database & Integrations, CMS, and Cloud & Performance
+- **Services** — React interfaces, backend integration, and commerce websites with inquiry prefill
+- **Contact** — Inquiry form integrated with FormSubmit and direct email/GitHub links
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured Projects
 
-## Expanding the ESLint configuration
+| Project | Category | Stack | Live Demo |
+| --- | --- | --- | --- |
+| **PulseMetrics** | Developer Tools | Next.js, PostgreSQL, Prisma, PageSpeed Insights | [pulsemetrics-one.vercel.app](https://pulsemetrics-one.vercel.app/) |
+| **NexoChat** | Full Stack | React.js, Node.js, Socket.io, MongoDB | [nexochat-alpha.vercel.app](https://nexochat-alpha.vercel.app/) |
+| **Fashion Studio** | E-Commerce | React.js, Node.js, Express, MongoDB | [fashion-studio-gamma.vercel.app](https://fashion-studio-gamma.vercel.app/) |
+| **Nivasa — Hotel Booking** | Full Stack | React.js, Node.js, Express, MongoDB | [stay-nest-psi-navy.vercel.app](https://stay-nest-psi-navy.vercel.app/) |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Framework:** React 19 + Vite 7
+- **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)
+- **Icons:** `lucide-react`, `react-icons`
+- **Linting:** ESLint 9
+
+## Project Structure
+
+```text
+public/
+  images/projects/   # Live project preview screenshots
+  favicon.svg
+  resume.pdf
+src/
+  components/
+    animations/      # FadeIn intersection observer wrapper
+    backgrounds/     # Radial gradient background glows
+    layout/          # Navbar and Footer
+    sections/        # Hero, Projects, About, Experience, Skills, Services, Contact
+    ui/              # ProjectCard, SectionIntro
+  data/              # projects.js, services.js, work.js
+  hooks/             # useScrollSpy.js
+  utils/             # constants.js
+  App.jsx
+  index.css
+  main.jsx
+```
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Run ESLint
+npm run lint
+```

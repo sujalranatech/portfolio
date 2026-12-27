@@ -29,7 +29,10 @@ export const toolkit = {
     "HTML5",
     "CSS3",
     "JavaScript",
+    "TypeScript",
     "React.js",
+    "Next.js",
+    "Tailwind CSS",
     "Bootstrap"
   ],
   "Backend": [
@@ -39,6 +42,8 @@ export const toolkit = {
     "PHP"
   ],
   "Database & Integrations": [
+    "PostgreSQL",
+    "Prisma",
     "MongoDB",
     "Firebase",
     "Socket.io",
