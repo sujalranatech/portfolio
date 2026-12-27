@@ -6,6 +6,7 @@ export const experience = [
     "end": "Present",
     "bullets": [
       "Build responsive user interfaces using React, JavaScript, HTML and CSS.",
+      "Built and customized WordPress websites with responsive page layouts and content management.",
       "Translate UI/UX designs into polished, accessible web experiences.",
       "Optimize frontend assets and scripts with Core Web Vitals in mind.",
       "Work with design and backend teams to integrate dynamic content."
