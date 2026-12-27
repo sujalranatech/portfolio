@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+.hero-title {
+  font-size: clamp(4.25rem, 10vw, 9rem);
+  font-weight: 800;
+  line-height: .9;
+  letter-spacing: -.075em;
+}
+
+.hero-statement {
+  font-size: clamp(2rem, 3.3vw, 3.5rem);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -.045em;
+}
+
+.hero-glow {
+  width: min(65vw, 850px);
+  aspect-ratio: 1;
+  top: -60%;
+  right: -22%;
+  background: radial-gradient(circle, rgba(75, 136, 52, .12) 0%, rgba(33, 72, 27, .06) 38%, transparent 70%);
+}
+
+.about-glow {
+  width: min(55vw, 650px);
+  aspect-ratio: 1;
+  top: 8%;
+  right: -15%;
+  background: radial-gradient(circle, rgba(75, 136, 52, .11), transparent 70%);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn { animation-name: fadeIn; animation-timing-function: ease-out; }
+
+.skills-list {
+  border-top: 1px solid rgba(255, 255, 255, .19);
+}
+
+.skills-row {
+  display: grid;
+  grid-template-columns: minmax(15rem, .8fr) minmax(0, 2fr);
+  gap: 2rem;
+  align-items: start;
+  padding: clamp(1.5rem, 3vw, 2.75rem) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .19);
+}
+
+.skills-row-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.skills-row-mark {
+  width: .55rem;
+  height: .55rem;
+  flex: none;
+  border-radius: 50%;
+  background: #8dff69;
+  box-shadow: 0 0 18px rgba(141, 255, 105, .45);
+}
+
+.skills-row h3 {
+  font-size: clamp(1.4rem, 2.1vw, 2rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.skills-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skills-items li {
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: 999px;
+  padding: .6rem 1rem;
+  color: rgba(255, 255, 255, .84);
+  background: rgba(255, 255, 255, .035);
+  line-height: 1.2;
+  transition: border-color .2s ease, background .2s ease, color .2s ease;
+}
+
+.skills-items li:hover {
+  border-color: rgba(141, 255, 105, .65);
+  background: rgba(141, 255, 105, .09);
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .skills-row {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skills-items li { transition: none; }
+  .animate-fadeIn { animation: none !important; }
+  html { scroll-behavior: auto; }
+}
+
+@theme {
+  --font-display: "Urbanist" , sans-serif;
+  --breakpoint-3xl: 1920px;
+  --color-primary: #8DFF69;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-display);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #000000;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  /* custom scrollbar */
+
+  ::-webkit-scrollbar{
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track{
+    background: #0a0a0a;
+  }
+
+  ::-webkit-scrollbar-thumb{
+    background: linear-gradient(180deg , #8DFF69 , #6FE047);
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover{
+    background: linear-gradient(180deg , #A8FF8D ,  #5BC92E);
+  }
+
+  /* firefox scrollbar */
+
+  *{
+    scrollbar-width: thin;
+    scrollbar-color: #6fe047 #0a0a0a;
+  }
+
+  /* hide scrollbar for carousel */
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar{
+    display: none;
+  }
+
+  /* Utility classes */
+  .animate-fadeIn {
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+}
