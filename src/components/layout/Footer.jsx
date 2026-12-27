@@ -115,7 +115,7 @@ const Footer = () => {
 
         {/* Bottom bar */}
         <FadeIn delay={300}>
-          <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div className="pt-8 border-t border-white/10 text-center">
             <p className="text-white/50 text-sm">
               © {new Date().getFullYear()} {PERSONAL_INFO.name}. All rights reserved.
             </p>
