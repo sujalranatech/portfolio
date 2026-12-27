@@ -37,7 +37,7 @@ export default function Contact({ topic, onClear }) {
           _subject: `Portfolio inquiry from ${name}`,
           _template: 'table',
           _honey: honeypot,
-          _url: 'https://son41.github.io/react_dev_portfolio/',
+          _url: 'https://portfolio-sujal-c1f3.vercel.app/',
         }),
       })
       const result = await response.json()

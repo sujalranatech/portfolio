@@ -10,6 +10,6 @@ export const PERSONAL_INFO = {
 }
 PERSONAL_INFO.resume = import.meta.env.BASE_URL + 'resume.pdf'
 
-export const SOCIAL_LINKS = { github: 'https://github.com/SoN41' }
+export const SOCIAL_LINKS = { github: 'https://github.com/sujalranatech' }
 export const ABOUT_STATS = [{label:'Degree',value:'B.Tech'}, {label:'Graduated',value:'2025'}, {label:'Certifications',value:'6'}]
 export const NAV_LINKS = ['projects','about','experience','skills','services','contact'].map(id => ({id,label:id[0].toUpperCase()+id.slice(1)}))
