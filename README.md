@@ -21,7 +21,7 @@ Personal portfolio website for **Sujal Rana**, Frontend & Full Stack Developer b
 | **PulseMetrics** | Developer Tools | Next.js, PostgreSQL, Prisma, PageSpeed Insights | [pulsemetrics-one.vercel.app](https://pulsemetrics-one.vercel.app/) |
 | **NexoChat** | Full Stack | React.js, Node.js, Socket.io, MongoDB | [nexochat-alpha.vercel.app](https://nexochat-alpha.vercel.app/) |
 | **Fashion Studio** | E-Commerce | React.js, Node.js, Express, MongoDB | [fashion-studio-gamma.vercel.app](https://fashion-studio-gamma.vercel.app/) |
-| **Nivasa — Hotel Booking** | Full Stack | React.js, Node.js, Express, MongoDB | [stay-nest-psi-navy.vercel.app](https://stay-nest-psi-navy.vercel.app/) |
+| **Nivasa — Hotel Inquiries** | Full Stack | React.js, Node.js, Express, MongoDB | [stay-nest-psi-navy.vercel.app](https://stay-nest-psi-navy.vercel.app/) |
 
 ## Tech Stack
 

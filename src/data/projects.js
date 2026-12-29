@@ -57,9 +57,9 @@ export const projects = [
     ]
   },
   {
-    "id": "online-booking-system",
-    "title": "Nivasa — Hotel Booking",
-    "description": "A hotel booking experience for discovering stays and searching by hotel and travel dates.",
+    "id": "hotel-inquiry-platform",
+    "title": "Nivasa — Hotel Inquiries",
+    "description": "A hotel discovery platform where visitors explore stays, select travel dates and rooms, and send an inquiry to the concierge.",
     "category": "Full Stack",
     "technologies": [
       "React.js",
@@ -71,8 +71,8 @@ export const projects = [
     "demoUrl": "https://stay-nest-psi-navy.vercel.app/",
     "features": [
       "Hotel and destination browsing",
-      "Hotel and stay-date search",
-      "Account login and booking flow"
+      "Stay-date and room selection",
+      "Room inquiry form with contact details"
     ]
   }
 ]

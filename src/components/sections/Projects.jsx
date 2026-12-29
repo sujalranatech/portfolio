@@ -43,7 +43,7 @@ const Projects = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionIntro icon={Briefcase} label="My Work" title="Featured Projects"
-          description="Explore my live work across web performance, messaging, commerce, and hotel booking." />
+          description="Explore my live work across web performance, messaging, commerce, and hotel inquiries." />
 
         {/* Category filter */}
         <FadeIn delay={100}>

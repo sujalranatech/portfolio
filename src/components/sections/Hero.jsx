@@ -34,7 +34,7 @@ export default function Hero() {
           <FadeIn delay={240}>
             <div className="lg:pt-1">
               <p className="max-w-lg text-base leading-relaxed text-white/65 sm:text-lg">
-                From responsive React screens to real-time messaging and booking flows, I make web products feel clear and work reliably.
+                From responsive React screens to real-time messaging and hotel inquiry flows, I make web products feel clear and work reliably.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-5">
                 <button onClick={() => scrollToSection('projects')}

@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   "location": "Gujarat, India",
   "email": "ranasujal04@gmail.com",
   "bio": [
-    "I’m a Computer Science and Engineering graduate and frontend developer at Baroda Web. I turn UI designs into responsive React interfaces, improve frontend performance and connect applications to backend data. My full-stack work includes real-time messaging, e-commerce and hotel booking."
+    "I’m a Computer Science and Engineering graduate and frontend developer at Baroda Web. I turn UI designs into responsive React interfaces, improve frontend performance and connect applications to backend data. My full-stack work includes real-time messaging, e-commerce and hotel discovery with room inquiries."
   ]
 }
 PERSONAL_INFO.resume = import.meta.env.BASE_URL + 'resume.pdf'
