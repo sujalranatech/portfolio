@@ -9,7 +9,16 @@ import { POST } from './api/contact.js'
 export default defineConfig(({ mode }) => {
   // Vite serves the same server-only endpoint locally; Vercel serves api/contact.js.
   const env = loadEnv(mode, process.cwd(), '')
-  for (const key of ['GMAIL_USER', 'GMAIL_APP_PASSWORD', 'CONTACT_TO_EMAIL']) {
+  for (const key of [
+    'SMTP_HOST',
+    'SMTP_PORT',
+    'SMTP_USER',
+    'SMTP_PASS',
+    'EMAIL_FROM',
+    'GMAIL_USER',
+    'GMAIL_APP_PASSWORD',
+    'CONTACT_TO_EMAIL',
+  ]) {
     if (!process.env[key] && env[key]) process.env[key] = env[key]
   }
 

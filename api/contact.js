@@ -53,22 +53,34 @@ export async function POST(request) {
     return Response.json({ error: 'Please check your name, email, and message.' }, { status: 400 })
   }
 
-  const mailUser = process.env.GMAIL_USER || 'ranasujal04@gmail.com'
-  const recipient = process.env.CONTACT_TO_EMAIL || mailUser
-  const appPassword = process.env.GMAIL_APP_PASSWORD
+  const smtpHost = process.env.SMTP_HOST
+  const smtpPort = Number(process.env.SMTP_PORT || 587)
+  const mailUser = process.env.SMTP_USER || process.env.GMAIL_USER || 'ranasujal04@gmail.com'
+  const mailPass = process.env.SMTP_PASS || process.env.GMAIL_APP_PASSWORD
+  const recipient = process.env.CONTACT_TO_EMAIL || 'ranasujal04@gmail.com'
+  const mailFrom = process.env.EMAIL_FROM || mailUser
 
-  if (!appPassword) {
+  if (!mailPass) {
     return Response.json({ error: 'The contact form is temporarily unavailable. Please email me directly.' }, { status: 503 })
   }
 
   try {
-    const transport = nodemailer.createTransport({
-      service: 'gmail',
-      auth: { user: mailUser, pass: appPassword },
-    })
+    const transport = nodemailer.createTransport(
+      smtpHost
+        ? {
+            host: smtpHost,
+            port: smtpPort,
+            secure: smtpPort === 465,
+            auth: { user: mailUser, pass: mailPass },
+          }
+        : {
+            service: 'gmail',
+            auth: { user: mailUser, pass: mailPass },
+          }
+    )
 
     await transport.sendMail({
-      from: mailUser,
+      from: mailFrom,
       to: recipient,
       replyTo: email,
       subject: `Portfolio inquiry from ${name}`,
