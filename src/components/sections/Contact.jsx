@@ -26,7 +26,7 @@ export default function Contact({ topic, onClear }) {
     setStatus(null)
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${PERSONAL_INFO.email}`, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
@@ -34,21 +34,17 @@ export default function Contact({ topic, onClear }) {
           email,
           message,
           topic: topic || 'General inquiry',
-          _subject: `Portfolio inquiry from ${name}`,
-          _template: 'table',
           _honey: honeypot,
-          _url: 'https://portfolio-sujal-c1f3.vercel.app/',
         }),
       })
       const result = await response.json()
-      const delivered = result.success === true || result.success === 'true'
 
-      if (response.ok && delivered) {
+      if (response.ok && result.ok === true) {
         form.reset()
         onClear()
         setStatus({ type: 'success', text: 'Inquiry sent. I’ll get back to you by email.' })
-      } else if (/activation/i.test(String(result.message || ''))) {
-        setStatus({ type: 'error', text: 'The contact form is awaiting activation. Please email me directly for now.' })
+      } else if (response.status === 503) {
+        setStatus({ type: 'error', text: 'The contact form is temporarily unavailable. Please email me directly.' })
       } else {
         throw new Error('Submission was not accepted')
       }

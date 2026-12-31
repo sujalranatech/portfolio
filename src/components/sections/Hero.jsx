@@ -42,7 +42,7 @@ export default function Hero() {
                   Explore projects <ArrowDownRight size={19} aria-hidden="true" />
                 </button>
                 <a className="text-sm font-semibold text-white underline decoration-white/40 underline-offset-8 hover:decoration-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary" href={PERSONAL_INFO.resume} download>
-                  Download résumé
+                  Download resume
                 </a>
               </div>
             </div>

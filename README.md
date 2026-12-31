@@ -12,7 +12,7 @@ Personal portfolio website for **Sujal Rana**, Frontend & Full Stack Developer b
 - **Experience** — Roles at Baroda Web and It Idol Technologies
 - **Skills** — Categorized toolkit across Frontend, Backend, Database & Integrations, CMS, and Cloud & Performance
 - **Services** — React interfaces, backend integration, and commerce websites with inquiry prefill
-- **Contact** — Inquiry form integrated with FormSubmit and direct email/GitHub links
+- **Contact** — Inquiry form that emails Sujal through a server-side Nodemailer endpoint, plus direct email/GitHub links
 
 ## Featured Projects
 
@@ -70,3 +70,9 @@ npm run preview
 # Run ESLint
 npm run lint
 ```
+
+## Contact email setup
+
+The contact form sends mail from `api/contact.js` using Nodemailer and Gmail SMTP. Create a `.env.local` file from `.env.example` for local development and set `GMAIL_APP_PASSWORD` to a Gmail app password for the account in `GMAIL_USER`. The password stays on the server; do not prefix it with `VITE_` or commit it. `CONTACT_TO_EMAIL` controls the recipient and defaults to `GMAIL_USER`.
+
+For the Vercel deployment, add the same variables in the project's Environment Variables settings and redeploy. The `/api/contact` route runs as a Vercel Function. Until the app password is provided, the form displays a direct email fallback rather than reporting a successful submission.
